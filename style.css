@@ -1,0 +1,200 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #17465a;
+    background: #fff8e9;
+}
+
+header {
+    background: #fff8e9;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #168da7;
+}
+
+nav a {
+    text-decoration: none;
+    color: #17465a;
+    margin-left: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff806b;
+}
+
+.hero {
+    min-height: 550px;
+    background: linear-gradient(
+        #a8e5ed,
+        #d6f3e8,
+        #ffe2a6
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    margin: 18px 0;
+    color: #17465a;
+}
+
+.hero-content h1 span {
+    color: #f47f68;
+}
+
+.hero-content p {
+    margin-bottom: 25px;
+    font-size: 18px;
+}
+
+.subtitle {
+    color: #168da7;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.button {
+    display: inline-block;
+    background: #168da7;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #ff806b;
+    transform: translateY(-3px);
+}
+
+.projects {
+    text-align: center;
+    padding: 80px 7%;
+}
+
+.projects h2 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    padding: 30px 20px;
+    border-radius: 22px;
+    background: white;
+    box-shadow: 0 8px 25px #17465a18;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.emoji {
+    font-size: 55px;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.halloween .emoji {
+    background: #f8c39b;
+}
+
+.images .emoji {
+    background: #f8c6d8;
+}
+
+.christmas .emoji {
+    background: #bce9d9;
+}
+
+.card h3 {
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 20px;
+    color: #617984;
+}
+
+.card a {
+    display: inline-block;
+    color: #168da7;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.card a:hover {
+    color: #ff806b;
+}
+
+.about {
+    background: #ffe8b9;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.about h2 {
+    margin-bottom: 20px;
+}
+
+.about p {
+    line-height: 1.7;
+}
+
+footer {
+    background: #17465a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media (max-width: 750px) {
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    header {
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+}
